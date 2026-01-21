@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Dashboard",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "YUePDxBho0OB4dKvYLtf-w",
+  "Reference": "gJ19aEtA7kSHJOuZy21Iog/YUePDxBho0OB4dKvYLtf-w",
+  "ParentRef": "gJ19aEtA7kSHJOuZy21Iog/blinL-P36EeE3WY2L4mxig",
+  "Created": "2026-01-21T00:38:05.5905489Z",
+  "Updated": "2026-01-21T00:38:05.5905489Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

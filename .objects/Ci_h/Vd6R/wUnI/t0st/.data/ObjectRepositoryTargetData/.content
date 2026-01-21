@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="K0xFleXKcUqh1rGR9j73Ug" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/home" DesignTimeRectangle="488, 531, 37, 26" ElementVisibilityArgument="Interactive" Guid="569cbf8c-07fc-4035-af95-f1d74d33ce0e" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACUAAAAaCAYAAAAwspV7AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFxSURBVFhH7ZW/a4NAGIbzPx0IbkLgtkqG0sGtdHHK1ExOlS4pZCgkYwtFuqeTQ0hAMEuX4BDIlEIhQ8FJyCAE3nLR1HiJP+qREooPvIN+58fj8Z02cIY0+BvnQC1VllqqLP9Lyp/ZsHomzHsuPRvLDb/6d1SSCkcdEEIyI99YQmKVpFYvGgi5xGDmw/f3s8J7n9UisUWqliQI+Y5pBKQ0WJ98hRHAi8UyI7cx/OKfSziBFCPAcjrGeHQkj9dbMcPhn0k4kVQOjvE3UuH8CfqFCrVMmnI0c834+qqD4Ue6v7jUxkOXsjlRDgUKo0BmM3ZrY3/2haUWfRWEUJjTgiN1hGBiQCEEtOel7otJORY0KXrTgF9UxNqFyXaYmnDX6ZKAlALKmkp67vHOwnug2x7G5PB1BKSib472vOTLxcwHUONZOlSqKvW6k1Kh3x35/xVEb+XvcCUpBC66rehoV4pE0X5b8V1/qCZ1YmqpstRSZfkGYz7imipG9cwAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cdb9e11f48852067428690ac3e133a22.png" xmlns="">0XdQRvSwcjkakGbBBMaMmIA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

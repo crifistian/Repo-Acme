@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge ACME System 1 - Dashboard",
+  "Type": "Screen",
+  "Id": "blinL-P36EeE3WY2L4mxig",
+  "Reference": "gJ19aEtA7kSHJOuZy21Iog/blinL-P36EeE3WY2L4mxig",
+  "ParentRef": "gJ19aEtA7kSHJOuZy21Iog/Vd6RqkVc_ECRYHP7ODCkdg",
+  "Created": "2026-01-21T00:34:47.6163542Z",
+  "Updated": "2026-01-21T00:34:47.6163542Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
