@@ -256,7 +256,7 @@
                 <av:PointCollection x:Key="ConnectorLocation">460.2,505.4 460.2,555</av:PointCollection>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <Sequence DisplayName="Guardar workitems en excel" sap:VirtualizedContainerService.HintSize="510.4,456" sap2010:WorkflowViewState.IdRef="Sequence_13">
+            <Sequence DisplayName="Guardar workitems en excel" sap:VirtualizedContainerService.HintSize="510.4,408" sap2010:WorkflowViewState.IdRef="Sequence_13">
               <Sequence.Variables>
                 <Variable x:TypeArguments="sd2:DataTable" Default="[New System.Data.DataTable]" Name="dtWorkItems" />
               </Sequence.Variables>
@@ -266,13 +266,13 @@
                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Edge ACME System 1 - Work Items" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="480,408" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="17d58ede-b4af-4120-84a5-e7345af160ef" Version="V2">
+              <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Edge ACME System 1 - Work Items" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="480,360" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="17d58ede-b4af-4120-84a5-e7345af160ef" Version="V2">
                 <uix:NApplicationCard.Body>
                   <ActivityAction x:TypeArguments="x:Object">
                     <ActivityAction.Argument>
                       <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                     </ActivityAction.Argument>
-                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="480,336" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="480,288" sap2010:WorkflowViewState.IdRef="Sequence_14">
                       <Sequence.Variables>
                         <Variable x:TypeArguments="sd2:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
                       </Sequence.Variables>
@@ -281,16 +281,6 @@
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'msedge.exe ACME System …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="17d58ede-b4af-4120-84a5-e7345af160ef" Version="V5">
-                        <uix:NClick.Target>
-                          <uix:TargetAnchorable BrowserURL="acme-test.uipath.com/home" ContentHash="K0xFleXKcUqh1rGR9j73Ug" DesignTimeRectangle="488, 531, 37, 26" ElementVisibilityArgument="Interactive" Guid="569cbf8c-07fc-4035-af95-f1d74d33ce0e" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACUAAAAaCAYAAAAwspV7AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFxSURBVFhH7ZW/a4NAGIbzPx0IbkLgtkqG0sGtdHHK1ExOlS4pZCgkYwtFuqeTQ0hAMEuX4BDIlEIhQ8FJyCAE3nLR1HiJP+qREooPvIN+58fj8Z02cIY0+BvnQC1VllqqLP9Lyp/ZsHomzHsuPRvLDb/6d1SSCkcdEEIyI99YQmKVpFYvGgi5xGDmw/f3s8J7n9UisUWqliQI+Y5pBKQ0WJ98hRHAi8UyI7cx/OKfSziBFCPAcjrGeHQkj9dbMcPhn0k4kVQOjvE3UuH8CfqFCrVMmnI0c834+qqD4Ue6v7jUxkOXsjlRDgUKo0BmM3ZrY3/2haUWfRWEUJjTgiN1hGBiQCEEtOel7otJORY0KXrTgF9UxNqFyXaYmnDX6ZKAlALKmkp67vHOwnug2x7G5PB1BKSib472vOTLxcwHUONZOlSqKvW6k1Kh3x35/xVEb+XvcCUpBC66rehoV4pE0X5b8V1/qCZ1YmqpstRSZfkGYz7imipG9cwAAAAASUVORK5CYII=" InformativeScreenshot="cdb9e11f48852067428690ac3e133a22.png" Reference="gJ19aEtA7kSHJOuZy21Iog/t0sts5LyK0W_4INUsj5dHQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive" />
-                        </uix:NClick.Target>
-                        <sap:WorkflowViewStateService.ViewState>
-                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                          </scg:Dictionary>
-                        </sap:WorkflowViewStateService.ViewState>
-                      </uix:NClick>
                       <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Work Items'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="17d58ede-b4af-4120-84a5-e7345af160ef" Version="V5">
                         <uix:NClick.Target>
                           <uix:TargetAnchorable BrowserURL="acme-test.uipath.com" CVScreenId="6e357d63-ed94-4501-8751-7dbfb2e12d7f" ContentHash="cWH_zHap7k2qyZlGIWYAFg" CvElementArea="457, 520, 205, 51" CvTextArea="525, 536, 92, 16" CvTextArgument="Work Items" CvType="Button" DesignTimeRectangle="460, 522, 200, 46" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                          Work Items' parentid='dashmenu' tag='BUTTON' /&gt;" Guid="7324ff17-3532-431b-ada9-d830ed5809b8" InformativeScreenshot="61f38d53045f8d880a97fd710a72d25c.png" Reference="gJ19aEtA7kSHJOuZy21Iog/ulZmUWWp40uGtbfJmJYPjA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
